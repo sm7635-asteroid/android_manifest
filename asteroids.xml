@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+    <remote name="sm7635-asteroid"
+            fetch="https://github.com/sm7635-asteroid/"
+            sync-c="true"
+            sync-tags="false" />
+
+    <!-- Device / Kernel / Vendor / Hardware (Nothing Phone 3a) -->
+    <project path="device/nothing/asteroids" name="device_nothing_asteroids" remote="sm7635-asteroid" revision="seventeen" />
+    <project path="kernel/nothing/sm7635" name="kernel_nothing_sm7635" remote="sm7635-asteroid" revision="seventeen" />
+    <project path="kernel/nothing/sm7635-modules" name="kernel_nothing_sm7635-modules" remote="sm7635-asteroid" revision="seventeen" />
+    <project path="kernel/nothing/sm7635-devicetrees" name="kernel_nothing_sm7635-devicetrees" remote="sm7635-asteroid" revision="seventeen" />
+    <project path="vendor/nothing/asteroids" name="vendor_nothing_asteroids" remote="sm7635-asteroid" revision="seventeen" />
+    <project path="hardware/nothing" name="hardware_nothing" remote="sm7635-asteroid" revision="seventeen" />
+
+    <!-- Glyph -->
+    <project path="packages/apps/ParanoidGlyph" name="packages_apps_ParanoidGlyph" remote="sm7635-asteroid" revision="seventeen" />
+    <project path="packages/apps/GlyphAdapter" name="packages_apps_GlyphAdapter" remote="sm7635-asteroid" revision="seventeen" />
+
+    <!-- Nothing Camera & Dolby -->
+    <project path="vendor/nothing/camera" name="vendor_nothing_camera" remote="sm7635-asteroid" revision="calcite-13000" />
+    <project path="hardware/dolby" name="hardware_dolby" remote="sm7635-asteroid" revision="yaap" />
+</manifest>
